@@ -1,0 +1,153 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{fontspec}
+\usepackage[portuguese, english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{portuguese}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+\usepackage{enumitem}
+\setlist[itemize]{label=-}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accentred}{HTML}{B91C1C}
+\definecolor{darkgray}{HTML}{1F2937}
+\definecolor{mutedgray}{HTML}{4B5563}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.75em}
+
+\begin{document}
+
+\begin{center}
+    {\color{accentred}\textbf{\MakeUppercase{Código Aberto, Soberania e Trabalho Digno}}}
+    
+    \vspace{0.4cm}
+    {\LARGE \textbf{\color{darkgray}MANIFESTO TECNOLÓGICO CONTRA A PRECARIZAÇÃO DE BRASILEIROS}}
+    
+    \vspace{0.25cm}
+    {\large \color{mutedgray}Pelo fim dos monopólios de uberização e pela devolução integral do valor gerado a quem trabalha}
+    
+    \vspace{0.3cm}
+    \rule{0.6\textwidth}{0.8pt}
+\end{center}
+
+\vspace{0.4cm}
+
+\section*{1. Preâmbulo: O Código Não é Neutro}
+
+Nós, desenvolvedores, engenheiros de software, designers, arquitetos de sistemas e trabalhadores da tecnologia, declaramos que não aceitamos mais que o nosso trabalho intelectual seja utilizado como instrumento de precarização e extração de riqueza da classe trabalhadora brasileira.
+
+Por trás de cada aplicativo de entrega, mobilidade urbana, fretes ou serviços gerais existe uma infraestrutura digital construída por nós. No entanto, sob o modelo atual dos monopólios e oligopólios de plataforma (como Uber, iFood, 99, Lalamove, GetNinjas e similares), a tecnologia deixou de ser uma ferramenta de eficiência coletiva para se tornar um mecanismo de \textbf{subordinação algorítmica} e drenagem financeira.
+
+Enquanto fundos de investimento globais apropriam-se de comissões que variam de 20\% a 35\% sobre cada corrida, entrega ou serviço, o trabalhador na ponta arca integralmente com os riscos, os custos de manutenção, o combustível, o desgaste físico e a insegurança jurídica. É hora de unir forças entre quem constrói o código e quem movimenta as cidades para encerrar esse ciclo.
+
+\section*{2. O Diagnóstico: A Ilusão da Autonomia e a Realidade dos Dados}
+
+A narrativa corporativa das plataformas digitais vende a ideia de ``empreendedorismo'', ``flexibilidade'' e ``autonomia''. Contudo, os dados oficiais do Instituto Brasileiro de Geografia e Estatística (IBGE --- PNAD Contínua, módulo de Trabalho por meio de Plataformas Digitais) revelam o oposto:
+
+\begin{center}
+\begin{tabular}{p{6.5cm} p{7.5cm}}
+\toprule
+\textbf{Indicador (Fonte: IBGE)} & \textbf{Realidade no Brasil} \\
+\midrule
+Contingente plataformizado & Cerca de \textbf{2 milhões} de trabalhadores atuando via aplicativos; 1,8 milhão (92,1\%) têm a plataforma como trabalho principal. \\
+\addlinespace
+Dependência exclusiva & \textbf{62,7\%} (1,1 milhão de pessoas) dependem exclusivamente das plataformas para obter renda. \\
+\addlinespace
+Jornada semanal média & \textbf{44,7 horas/semana} --- 5,4 horas a mais que a média dos demais ocupados do setor privado (39,3 horas). \\
+\addlinespace
+Estagnação de rendimentos & Crescimento real acumulado de apenas \textbf{1,0\%} entre 2022 e 2025, frente a 10,6\% no restante do setor privado. \\
+\addlinespace
+Informalidade e desproteção & Mais de \textbf{70\%} atuam na informalidade e mais de dois terços não possuem cobertura previdenciária básica. \\
+\addlinespace
+Expansão para outros setores & Plataformas de serviços gerais e profissionais cresceram \textbf{55,4\%} entre 2022 e 2025 (300 mil trabalhadores). \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Na prática, não existe autonomia real quando um algoritmo proprietário define unilateralmente o valor do repasse, impõe metas invisíveis e aplica bloqueios sumários sem direito de defesa. O algoritmo não eliminou o patrão; apenas ocultou a subordinação e suprimiu direitos.
+
+\section*{3. A Desmistificação Técnica: O Monopólio é Artificial}
+
+De desenvolvedor para desenvolvedor, precisamos dizer a verdade técnica: \textbf{o software que sustenta esses monopólios não possui nenhum segredo tecnológico inatingível}.
+
+Serviços de geolocalização, cálculo de rotas, filas de mensageria em tempo real, algoritmos de pareamento (\textit{matching}) e integração com sistemas de pagamento instantâneo (como o Pix) são tecnologias maduras, amplamente documentadas e disponíveis em ecossistemas de código aberto.
+
+O poder de empresas como Uber e iFood não reside na genialidade de sua engenharia, mas em três barreiras artificiais:
+\begin{itemize}
+    \item \textbf{Efeito de rede financiado por capital especulativo:} subsídios temporários para queimar concorrentes locais e concentrar oferta e demanda.
+    \item \textbf{Assimetria e sequestro de dados:} apropriação privada dos dados de mobilidade urbana, consumo e trabalho gerados localmente.
+    \item \textbf{Opacidade algorítmica:} caixas-pretas que impedem trabalhadores, estabelecimentos e consumidores de auditar como as tarifas e taxas são calculadas.
+\end{itemize}
+
+Em termos estritamente técnicos, o custo computacional de processar uma transação ou rotear uma entrega é uma fração mínima de centavo. Cobrar até um terço do valor do trabalho humano sob a justificativa de ``intermediação tecnológica'' é puro extrativismo digital.
+
+\section*{4. Os Cinco Princípios da Tecnologia a Serviço do Trabalho}
+
+Propomos que toda iniciativa tecnológica voltada à intermediação de trabalho, logística e serviços locais adote os seguintes pilares inegociáveis:
+
+\begin{enumerate}
+    \item \textbf{Custo real de infraestrutura e contas abertas:} O objetivo é construir um superapp substituto e modular que cobre exclusivamente os custos estritos de operação (nuvem, servidores, mapas, ferramentas técnicas e equipe essencial de sustentação) --- com prestação de contas 100\% aberta, pública e auditável em tempo real. Zero margem de lucro especulativa.
+    \item \textbf{Código 100\% Open Source com reciprocidade obrigatória:} Todo o código-fonte será publicado sob licenças modernas de copyleft forte (como \textbf{GNU AGPLv3} para o código de rede e \textbf{Apache 2.0 / MIT} apenas para SDKs de integração), garantindo que qualquer alteração ou implantação em servidor permaneça aberta e auditável --- impedindo que empresas apropriem-se do código para fechar o sistema.
+    \item \textbf{Soberania coletiva dos dados:} Os dados gerados nas cidades pertencem às comunidades, cooperativas e trabalhadores que os produzem, sendo vedada sua comercialização ou uso para manipulação comportamental.
+    \item \textbf{Governança democrática e cooperativista:} A tecnologia deve ser controlada por cooperativas de trabalhadores, associações de classe e redes locais --- nunca o trabalhador submetido ao controle unilateral de uma corporação.
+    \item \textbf{Protocolos abertos, segurança unificada e interoperabilidade:} Contra os jardins murados dos monopólios, defendemos padrões federados e abertos que permitam a motoristas, entregadores, pequenos comércios e consumidores conectarem-se com segurança, compartilhando ferramentas unificadas de validação antifraude e proteção mútua sem depender de um único intermediário privado.
+\end{enumerate}
+
+\section*{5. Chamado a Todos os Brasileiros: Como Unir Forças}
+
+Este não é um movimento restrito a programadores, nem uma campanha de arrecadação financeira. \textbf{Não pedimos e não aceitamos doações em dinheiro.} A força desta iniciativa reside na colaboração voluntária, na transparência radical e na união de habilidades da sociedade brasileira.
+
+Convocamos todos os brasileiros e brasileiras a se juntarem ao manifesto e contribuírem na frente em que puderem atuar:
+
+\begin{itemize}
+    \item \textbf{Código, Segurança e Infraestrutura (Devs, Arquitetos, DevOps, InfoSec):} Desenvolvendo e mantendo o superapp \textit{Open Source} em entregas por fases, com arquitetura leve, módulos antifraude compartilhados e baixo custo de nuvem.
+    \item \textbf{Especialistas Jurídicos, Contábeis e Econômicos:} Ajudando a estruturar a blindagem jurídica da iniciativa, a conformidade regulatória e o modelo matemático e contábil de rateio estrito dos custos operacionais.
+    \item \textbf{Artes, Design e Experiência (Designers, Ilustradores, UX/UI):} Criando identidades visuais, interfaces acessíveis, materiais gráficos e peças de comunicação que tornem as ferramentas intuitivas e humanas.
+    \item \textbf{Organização e Articulação (Trabalhadores, Cooperativas, Estabelecimentos):} Conectando motoristas, entregadores, prestadores de serviço e comércios locais para estruturar a operação na ponta e validar cada fase da plataforma.
+    \item \textbf{Comunicadores, Influenciadores e Apoio Público:} Compartilhando este manifesto e, assim que o primeiro MVP estiver funcional, amplificando a ferramenta para virar a chave da demanda popular --- inclusive contratando auditorias técnicas independentes para comprovar ao público a honestidade do código antes de divulgá-lo.
+\end{itemize}
+
+\section*{6. Estratégia de Virada, Arquitetura em Fases e Pontos em Aberto}
+
+Este manifesto é um documento vivo, aberto a críticas, revisões e contribuições coletivas. Sabemos que o maior desafio de qualquer alternativa aos monopólios é a \textbf{virada de demanda}: atrair passageiros e consumidores para que motoristas e entregadores possam migrar gradualmente sem perder renda.
+
+Para vencer essa barreira, nossa estratégia segue uma ordem clara: \textbf{primeiro entregamos o MVP pronto e auditável; depois convocamos grandes comunicadores e influenciadores} para dizer: \textit{``a ferramenta está pronta, auditada e nas mãos da sociedade --- agora é com vocês ajudarem o trabalhador precarizado''}. Como o código é aberto, qualquer influenciador ou organização pode contratar seus próprios auditores independentes para verificar o sistema antes de divulgá-lo, comprovando que a plataforma é 100\% honesta e que a taxa cobrada é mínima e estritamente operacional.
+
+A construção técnica ocorrerá de forma modular e progressiva:
+
+\begin{itemize}
+    \item \textbf{Fase 1 --- MVP de Mobilidade Urbana (Motoristas):} Lançamento do núcleo base do superapp focado no transporte de passageiros, validando geolocalização, roteamento, pagamento direto e prestação de contas em tempo real antes da campanha massiva de adoção.
+    \item \textbf{Fase 2 --- Logística e Delivery (Entregadores e Estabelecimentos):} Expansão da mesma base tecnológica para entregas rápidas, fretes urbanos e integração direta com restaurantes e comércios locais.
+    \item \textbf{Fase 3 --- Serviços Gerais e Ecossistema Federado:} Abertura de módulos para prestadores de serviços autônomos e interconexão entre instâncias locais.
+\end{itemize}
+
+Paralelamente, permanecem em aberto para construção conjunta com especialistas e a comunidade:
+
+\begin{itemize}
+    \item \textbf{Formato institucional sem fins lucrativos e modelo de custeio (Em aberto --- busca especialistas):} Avaliação junto a advogados, contadores e economistas da estruturação de uma \textbf{ONG ou associação sem fins lucrativos}, permitindo contratar funcionários dedicados (engenharia, suporte, segurança e moderação) e manter os servidores com uma taxa operacional baixa e transparente --- sem visar o lucro exacerbado dos monopólios e abatendo qualquer excedente.
+    \item \textbf{Blindagem jurídica e governança (Em aberto --- busca especialistas):} Apoio de especialistas em direito digital, trabalhista, cooperativismo e terceiro setor para blindar a organização contra ataques judiciais de monopólios, garantir a aplicação efetiva da licença \textbf{AGPLv3} e estruturar a mediação justa de conflitos sem banimentos automatizados.
+    \item \textbf{Ferramentas unificadas de segurança e antifraude:} Desenho coletivo de protocolos abertos para verificação de identidade, prevenção a fraudes e segurança física e digital --- protegendo tanto os trabalhadores quanto os passageiros, clientes e estabelecimentos que utilizam o sistema.
+    \item \textbf{Portabilidade de reputação:} Padrões abertos que permitam ao trabalhador carregar seu histórico e avaliações entre diferentes instâncias locais sem ficar refém de um único servidor.
+\end{itemize}
+
+\section*{7. Chamado Final}
+
+A história da computação mostra que infraestruturas críticas --- como a própria Internet, o Linux e os protocolos abertos da web --- prosperaram quando foram construídas de forma colaborativa e livre, e não trancadas sob monopólios privados.
+
+Não precisamos de mais um aplicativo bilionário que transforma trabalhadores em números descartáveis. Precisamos de engenharia colocada a serviço da dignidade humana e da soberania local.
+
+\textbf{Junte-se a nós. Fork o sistema. Devolva o valor a quem trabalha.}
+
+\vspace{0.8cm}
+\hrule
+\vspace{0.3cm}
+{\small \textbf{Fonte Oficial dos Dados:}
+\begin{itemize}
+    \item IBGE --- Instituto Brasileiro de Geografia e Estatística. \textit{Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua): Trabalho por meio de Plataformas Digitais.} Rio de Janeiro: IBGE, 2026. Disponível em: \url{https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=2102309}
+\end{itemize}
+}
+
+\end{document}
