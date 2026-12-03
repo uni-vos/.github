@@ -38,7 +38,7 @@ Todo código submetido aos repositórios da organização deve respeitar os segu
 1. **Zero Caixa-Preta:** Algoritmos de pareamento (*matching*), cálculo de tarifas, repasses e taxas operacionais devem ser transparentes, determinísticos e documentados.
 2. **Baixo Custo Operacional:** Evite dependências de APIs proprietárias caras que inviabilizem a manutenção da plataforma com taxa mínima. Dê preferência a padrões abertos (ex.: OpenStreetMap, PostGIS, protocolos abertos).
 3. **Sem Banimento Silencioso:** Nenhuma funcionalidade pode aplicar bloqueios ou penalidades permanentes de forma puramente automatizada sem registro auditável e fluxo de contestação humana.
-4. **Uso de Skills de IA:** Se você utiliza assistentes de IA (Copilot, Cursor, Claude Code, etc.), certifique-se de que o agente leu o arquivo `AGENTS.md` e as regras em `.github/skills/` antes de gerar código.
+4. **Uso de Skills de IA:** Se você utiliza assistentes de IA (Copilot, Cursor, Claude Code, etc.), certifique-se de que o agente leu o arquivo `AGENTS.md` e as regras em `.github/skills/` antes de gerar código. As skills cobrem [arquitetura soberana](../skills/arquitetura-soberana/SKILL.md), [auditabilidade de repasse](../skills/auditabilidade-de-repasse/SKILL.md), [segurança e LGPD](../skills/seguranca-e-lgpd/SKILL.md) e [padrão de PR](../skills/padrao-de-pr/SKILL.md).
 
 ---
 
