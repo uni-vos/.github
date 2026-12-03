@@ -65,7 +65,6 @@ Este movimento **não pede nem aceita doações financeiras**. A construção é
 ## Documentação e Estrutura do Repositório
 
 * [`manifesto_contra_uberizacao.tex`](./manifesto_contra_uberizacao.tex) — Código-fonte em LaTeX do manifesto completo (documento vivo em construção).
-* [`manifesto_contra_uberizacao.pdf`](./manifesto_contra_uberizacao.pdf) — Versão compilada para leitura e compartilhamento.
 * [`AGENTS.md`](./AGENTS.md) — Diretrizes de arquitetura, segurança e auditabilidade para colaboradores e assistentes de IA.
 * **[Aba Issues / Discussions](../../issues)** — Pontos em aberto, decisões de arquitetura (ADRs) e tarefas disponíveis para voluntários.
 
